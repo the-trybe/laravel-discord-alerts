@@ -1,5 +1,8 @@
 # Laravel Discord Alerts
 
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/the-trybe/laravel-discord-alerts.svg?style=flat-square)](https://packagist.org/packages/the-trybe/laravel-discord-alerts)
+[![Total Downloads](https://img.shields.io/packagist/dt/the-trybe/laravel-discord-alerts.svg?style=flat-square)](https://packagist.org/packages/the-trybe/laravel-discord-alerts)
+
 Automatically send beautiful Discord notifications when your Laravel queue jobs fail. Zero configuration needed beyond the webhook URL!
 
 
